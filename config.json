@@ -72,6 +72,25 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "python-file-practice",
+      "title": "Python File Practice",
+      "description": "Reading student records from CSV and writing a class summary in Python",
+      "path": "assignments/python-file-practice",
+      "dueDate": "2026-12-28",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        },
+        {
+          "name": "Student Records",
+          "file": "students.csv",
+          "type": "csv"
+        }
+      ]
     }
   ]
 }
